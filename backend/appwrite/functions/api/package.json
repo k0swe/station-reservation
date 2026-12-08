@@ -9,6 +9,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "node-appwrite": "^32.0.0"
+    "node-appwrite": "^33.0.0"
   }
 }
